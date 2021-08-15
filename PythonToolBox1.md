@@ -1,6 +1,6 @@
-# PythonToolBox1
 
-## 1. Writing your own functions
+
+# 1. Writing your own functions
 
 ### Write a simple function
 ```python
@@ -172,7 +172,7 @@ result = count_entries(tweets_df,'lang')
 print(result)
 ```
 
-## 2. Default arguments, variable-length arguments and scope
+# 2. Default arguments, variable-length arguments and scope
 
 ### Pop quiz on understanding scope
 #### func1() prints out 3, func2() prints out 10, and the value of num in the global scope is 6
@@ -457,7 +457,7 @@ print(result1)
 print(result2)
 ```
 
-## 3. Lambda functions
+# 3. Lambda functions
 
 ### Pop quiz on lambda functions
 #### How would you write a lambda function add_bangs that adds three exclamation points '!!!' to the end of a string a?
