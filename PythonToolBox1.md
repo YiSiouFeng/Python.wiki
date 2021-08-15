@@ -1,6 +1,6 @@
 # PythonToolBox1
 
-##1. Writing your own functions
+## 1. Writing your own functions
 
 ### Write a simple function
 ```python
