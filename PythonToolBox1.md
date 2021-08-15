@@ -51,9 +51,6 @@ yell = shout('congratulations')
 # Print yell
 print(yell)
 ```
-
-## 2. Multiple parameters and return values
-
 ### Functions with multiple parameters
 ```python
 # Define shout with parameters word1 and word2
@@ -175,7 +172,7 @@ print(result)
 # 2. Default arguments, variable-length arguments and scope
 
 ### Pop quiz on understanding scope
-#### func1() prints out 3, func2() prints out 10, and the value of num in the global scope is 6
+##### *func1() prints out 3, func2() prints out 10, and the value of num in the global scope is 6
 
 ### The keyword global
 ```python
