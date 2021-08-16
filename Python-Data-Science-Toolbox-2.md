@@ -630,13 +630,3 @@ plot_pop('ind_pop_data.csv','ARB')
 ```
 
 ** Finished by 2021/08/16 **
-
-
-
-
-
-
-
-
-# 3. Bringing it all together!
-
